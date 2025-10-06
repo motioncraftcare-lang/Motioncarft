@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motioncraft — Crafting Intelligent Motion Through AI Creativity</title>
+    <meta name="description" content="Motioncraft is a creative AI content agency crafting cinematic designs, motion, and experiences with intelligent automation." />
+    <meta name="keywords" content="Motioncraft, AI agency, creative AI, motion design, generative design, video, branding" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:title" content="Motioncraft — AI Creative Content Agency" />
+    <meta property="og:description" content="Crafting Intelligent Motion Through AI Creativity." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://motioncraft.example.com" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1527443224154-c4f2a9b1d593?auto=format&fit=crop&w=1200&q=60" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Fixed Navigation -->
+    <header class="site-header" id="top">
+      <nav class="nav">
+        <a href="#hero" src="logo_mc.png" alt="Motioncraft" ></a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#statement">Philosophy</a></li>
+          <li><a href="#showcase">Showcase</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Support</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Background Canvas for Particles / Waves -->
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Hero Section -->
+    <!--
+      How to customize the logo in the hero:
+      - Option A (Text): Edit the anchor with class "logo" in the header and the
+        <span class="brand-glow">Motioncraft</span> inside the <h1> below.
+      - Option B (Image): Replace the anchor text with an <img src="/path/to/logo.svg" alt="Motioncraft" />
+        and optionally keep the text visually hidden for accessibility.
+      - Tip: The logo hover underline and gradient are controlled via .logo and .brand-glow in style.css.
+    -->
+    <main>
+      <section id="hero" class="section hero">
+        <div class="hero__content">
+          <h1 class="brand-title">
+            <span class="brand-glow">Motioncraft</span>
+          </h1>
+          <p class="tagline">Crafting Intelligent Motion Through AI Creativity.</p>
+          <div class="hero__actions">
+            <a class="btn btn-primary" href="#showcase">Explore Work</a>
+            <a class="btn btn-ghost" href="#contact">Get Support</a>
+          </div>
+        </div>
+        <div class="hero__accents" aria-hidden="true">
+          <div class="orb orb--one"></div>
+          <div class="orb orb--two"></div>
+          <div class="scanlines"></div>
+        </div>
+      </section>
+
+      <!-- Motion Statement Section -->
+      <section id="statement" class="section statement reveal">
+        <div class="container">
+          <h2 class="section-title">Our Motion Statement</h2>
+          <p class="lead">
+            At Motioncraft, we fuse AI and creativity to bring stories, designs, and experiences to life.
+          </p>
+        </div>
+      </section>
+
+      <!-- Showcase Section -->
+      <section id="showcase" class="section showcase">
+        <div class="container">
+          <h2 class="section-title">Showcase</h2>
+          <div class="grid">
+            <!-- Project Card 1 -->
+            <article class="card reveal" aria-label="Project 1">
+              <div class="media media--image">
+                <img src="Sample_makeup.png" alt="Generative neon landscape" loading="lazy" />
+              </div>
+              <div class="card__overlay">
+                <h3>Neon Scapes</h3>
+                <p>AI-generated motion landscapes with dynamic lighting and depth.</p>
+              </div>
+            </article>
+
+            <!-- Project Card 2 (Video) -->
+            <article class="card reveal" aria-label="Project 2">
+              <div class="media media--video">
+                <video src="Vid_ad1.mp4" muted loop playsinline preload="metadata"></video>
+                <button class="video-toggle" aria-label="Play/Pause">▶</button>
+              </div>
+              <div class="card__overlay">
+                <h3>Waveform</h3>
+                <p>Procedural waveforms synchronized to generative soundscapes.</p>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="card reveal" aria-label="Project 3">
+              <div class="media media--image">
+                <img src="Sample_perfume.jpeg" alt="Abstract tech shapes" loading="lazy" />
+              </div>
+              <div class="card__overlay">
+                <h3>Vector Pulse</h3>
+                <p>Minimal kinetic typography driven by AI mood analysis.</p>
+              </div>
+            </article>
+
+            <!-- Project Card 4 (Video) -->
+            <article class="card reveal" aria-label="Project 4">
+              <div class="media media--video">
+                <video src="https://cdn.coverr.co/videos/coverr-colorful-glass-shapes-4216/1080p.mp4" muted loop playsinline preload="metadata"></video>
+                <button class="video-toggle" aria-label="Play/Pause">▶</button>
+              </div>
+              <div class="card__overlay">
+                <h3>Prism Drift</h3>
+                <p>Refractive glass motion with neon highlight trails.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section id="about" class="section about reveal">
+        <div class="container">
+          <h2 class="section-title">About Us</h2>
+          <p class="lead">
+            We are designers, animators, and engineers exploring the frontier where AI meets motion.
+            Our team blends research-grade models with cinematic craft to produce branded experiences,
+            product visuals, and narrative sequences.
+          </p>
+
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Support / Contact Section -->
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2 class="section-title">Support</h2>
+          <p class="lead">Have a project or need assistance? Send us a message.</p>
+
+          <form id="support-form" class="form" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button id="submitBtn" type="submit" class="btn btn-primary">Send Message</button>
+              <span id="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+
+          <!--
+            Google Sheets Integration (via Google Apps Script)
+            --------------------------------------------------
+            1) Create a Google Sheet with columns: timestamp, name, email, message
+            2) Extensions → Apps Script → New project. Paste a doPost handler:
+
+            function doPost(e) {
+              const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Sheet1');
+              const data = JSON.parse(e.postData.contents);
+              sheet.appendRow([new Date(), data.name, data.email, data.message]);
+              return ContentService
+                .createTextOutput(JSON.stringify({ ok: true }))
+                .setMimeType(ContentService.MimeType.JSON)
+                .setHeader('Access-Control-Allow-Origin', '*');
+            }
+
+            3) Deploy → New deployment → type: Web app
+               - Execute as: Me
+               - Who has access: Anyone
+            4) Copy the Web app URL and replace GAS_ENDPOINT in script.js
+          -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Motioncraft. All rights reserved.</p>
+        <p>Contact: <a href="mailto:motioncraft.care@gmail.com">motioncraft.care@gmail.com</a></p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+  </html>
